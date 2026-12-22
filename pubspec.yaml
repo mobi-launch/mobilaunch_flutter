@@ -35,12 +35,12 @@ dependencies:
   # Onboarding, reviews and saved values
   in_app_review: ^2.0.12
   introduction_screen: ^5.0.1
+  share_plus: ^13.3.1
   shared_preferences: ^2.5.6
 
   # Only used by the example apps
   camera: ^0.12.2
   flutter_markdown_plus: ^1.1.0
-  share_plus: ^13.3.1
 
 dev_dependencies:
   flutter_test:
